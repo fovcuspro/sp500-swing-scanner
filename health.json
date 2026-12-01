@@ -1,9 +1,10 @@
 {
-  "checked_at": "2026-11-27T21:44:53Z",
-  "status": "ok",
+  "checked_at": "2026-12-01T03:22:45Z",
+  "status": "stale",
   "issues": [
+    "Last scan was 4 days ago (2026-11-27)",
     "Previous scan returned 0 setups"
   ],
-  "last_scan_date": "2026-11-26",
+  "last_scan_date": "2026-11-27",
   "last_setup_count": 0
 }
