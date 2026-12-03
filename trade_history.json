@@ -2431,5 +2431,54 @@
       "tiers_hit": []
     },
     "status": "stop_hit"
+  },
+  {
+    "id": "CAH_2026-12-03",
+    "ticker": "CAH",
+    "company_name": "Cardinal Health",
+    "sector": "",
+    "date_generated": "2026-12-03",
+    "setup_type": "Momentum Pullback",
+    "score": 6.216,
+    "score_breakdown": {
+      "trend_strength": 5.32,
+      "pullback_quality": 8.85,
+      "volume_confirm": 2.74
+    },
+    "regime": "",
+    "entry_price": 268.85,
+    "stop_loss": 263.0,
+    "swing_stop": null,
+    "atr_stop": null,
+    "stop_method": "swing",
+    "target": 286.29,
+    "risk_reward": 2.98,
+    "exit_plan": {},
+    "position_sizing": {},
+    "indicators": {
+      "rsi": 50.1,
+      "ma50": 254.55,
+      "ma200": 227.79,
+      "high_20d": 286.29,
+      "pullback_pct": 6.1,
+      "volume_ratio": 1.77
+    },
+    "reasoning": "CAH is 6.1% below its 20-day high with RSI at 50.1, offering a controlled pullback into an uptrend (price above 50 MA at 254.55). Volume spiked 1.77\u00d7 above average on a bullish candle, confirming institutional interest.",
+    "outcomes": {
+      "1w_price": null,
+      "2w_price": null,
+      "4w_price": null,
+      "1w_return_pct": null,
+      "2w_return_pct": null,
+      "4w_return_pct": null,
+      "max_gain_pct": null,
+      "max_drawdown_pct": null,
+      "target_hit": false,
+      "stop_hit": false,
+      "last_price": null,
+      "last_return_pct": null,
+      "last_checked": null
+    },
+    "status": "open"
   }
 ]
