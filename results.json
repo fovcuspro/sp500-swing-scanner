@@ -1,8 +1,8 @@
 {
-  "scan_date": "2026-12-17",
-  "scan_time_utc": "18:09:33",
+  "scan_date": "2026-12-18",
+  "scan_time_utc": "17:57:16",
   "universe": "S&P 500 (503 tickers)",
-  "candidates_found": 2,
+  "candidates_found": 1,
   "strategy": {
     "name": "Momentum Pullback",
     "timeframe": "Daily",
@@ -23,60 +23,32 @@
   },
   "top_setups": [
     {
-      "ticker": "WTW",
-      "company_name": "Willis Towers Watson",
-      "score": 6.238,
+      "ticker": "VTRS",
+      "company_name": "Viatris",
+      "score": 6.106,
       "score_breakdown": {
-        "trend_strength": 4.21,
-        "pullback_quality": 9.34,
-        "volume_confirm": 4.09
+        "trend_strength": 5.44,
+        "pullback_quality": 9.74,
+        "volume_confirm": 0.17
       },
       "setup": "Momentum Pullback",
-      "price": 342.0,
+      "price": 19.6,
       "entry_zone": {
-        "low": 340.29,
-        "high": 343.71
+        "low": 19.5,
+        "high": 19.7
       },
-      "stop_loss": 324.99,
-      "target": 361.84,
-      "risk_reward": 1.17,
+      "stop_loss": 18.58,
+      "target": 20.67,
+      "risk_reward": 1.05,
       "indicators": {
-        "rsi": 49.7,
-        "ma50": 331.0,
-        "ma200": 300.56,
-        "high_20d": 361.84,
-        "pullback_pct": 5.5,
-        "volume_ratio": 2.0
+        "rsi": 49.8,
+        "ma50": 19.26,
+        "ma200": 16.59,
+        "high_20d": 20.67,
+        "pullback_pct": 5.2,
+        "volume_ratio": 1.33
       },
-      "reasoning": "WTW is 5.5% below its 20-day high with RSI at 49.7, offering a controlled pullback into an uptrend (price above 50 MA at 331.0). Volume spiked 2.0\u00d7 above average on a bullish candle, confirming institutional interest."
-    },
-    {
-      "ticker": "AMGN",
-      "company_name": "Amgen",
-      "score": 6.132,
-      "score_breakdown": {
-        "trend_strength": 5.74,
-        "pullback_quality": 8.97,
-        "volume_confirm": 1.24
-      },
-      "setup": "Momentum Pullback",
-      "price": 466.91,
-      "entry_zone": {
-        "low": 464.58,
-        "high": 469.24
-      },
-      "stop_loss": 459.44,
-      "target": 488.53,
-      "risk_reward": 2.89,
-      "indicators": {
-        "rsi": 50.9,
-        "ma50": 453.42,
-        "ma200": 387.68,
-        "high_20d": 488.53,
-        "pullback_pct": 4.4,
-        "volume_ratio": 1.51
-      },
-      "reasoning": "AMGN is 4.4% below its 20-day high with RSI at 50.9, offering a controlled pullback into an uptrend (price above 50 MA at 453.42). Volume spiked 1.51\u00d7 above average on a bullish candle, confirming institutional interest."
+      "reasoning": "VTRS is 5.2% below its 20-day high with RSI at 49.8, offering a controlled pullback into an uptrend (price above 50 MA at 19.26). Volume spiked 1.33\u00d7 above average on a bullish candle, confirming institutional interest."
     }
   ]
 }
