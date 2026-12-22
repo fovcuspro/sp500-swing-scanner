@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-21T21:23:36Z",
+  "generated_at": "2026-12-22T19:46:02Z",
   "total_trades": 59,
-  "open_trades": 13,
-  "closed_trades": 46,
-  "win_rate": 0.609,
-  "avg_return_pct": 0.71,
-  "avg_win_pct": 3.84,
+  "open_trades": 12,
+  "closed_trades": 47,
+  "win_rate": 0.617,
+  "avg_return_pct": 0.83,
+  "avg_win_pct": 3.93,
   "avg_loss_pct": -4.15,
-  "expectancy": 0.72,
+  "expectancy": 0.84,
   "best_trade": {
     "ticker": "JBHT",
     "date": "2026-06-19",
@@ -25,9 +25,9 @@
       "avg_return": -0.12
     },
     "6-7": {
-      "count": 10,
-      "win_rate": 0.6,
-      "avg_return": 2.62
+      "count": 11,
+      "win_rate": 0.636,
+      "avg_return": 2.97
     },
     "7-8": {
       "count": 4,
@@ -57,9 +57,9 @@
       "avg_return": 2.11
     },
     "50-55": {
-      "count": 19,
-      "win_rate": 0.579,
-      "avg_return": 2.11
+      "count": 20,
+      "win_rate": 0.6,
+      "avg_return": 2.33
     },
     "55-60": {
       "count": 12,
@@ -74,9 +74,9 @@
       "avg_return": -1.22
     },
     "5-6%": {
-      "count": 10,
-      "win_rate": 0.7,
-      "avg_return": 3.0
+      "count": 11,
+      "win_rate": 0.727,
+      "avg_return": 3.31
     },
     "6-8%": {
       "count": 20,
@@ -91,9 +91,9 @@
       "avg_return": 3.26
     },
     "unknown": {
-      "count": 34,
-      "win_rate": 0.529,
-      "avg_return": -0.19
+      "count": 35,
+      "win_rate": 0.543,
+      "avg_return": 0.0
     }
   },
   "by_sector": {
@@ -133,16 +133,16 @@
       "avg_return": 4.56
     },
     "Unknown": {
-      "count": 34,
-      "win_rate": 0.529,
-      "avg_return": -0.19
+      "count": 35,
+      "win_rate": 0.543,
+      "avg_return": 0.0
     }
   },
   "stop_ab_test": {
     "swing": {
-      "count": 12,
-      "win_rate": 0.667,
-      "avg_return": 2.77
+      "count": 13,
+      "win_rate": 0.692,
+      "avg_return": 3.05
     },
     "atr": {
       "count": 10,
@@ -151,6 +151,15 @@
     }
   },
   "recent_trades": [
+    {
+      "ticker": "FOX",
+      "company_name": "Fox Corporation (Class B)",
+      "date": "2026-12-21",
+      "score": 6.548,
+      "return_pct": 6.43,
+      "status": "target_hit",
+      "days_held": 1
+    },
     {
       "ticker": "BDX",
       "company_name": "Becton Dickinson",
@@ -411,15 +420,6 @@
       "return_pct": -2.3,
       "status": "target_hit",
       "days_held": 24
-    },
-    {
-      "ticker": "KEY",
-      "company_name": "KeyCorp",
-      "date": "2026-05-18",
-      "score": 3.74,
-      "return_pct": 0.19,
-      "status": "target_hit",
-      "days_held": 25
     }
   ]
 }
