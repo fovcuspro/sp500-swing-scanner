@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-30T19:59:39Z",
+  "generated_at": "2026-12-31T20:20:36Z",
   "total_trades": 59,
-  "open_trades": 11,
-  "closed_trades": 48,
-  "win_rate": 0.625,
-  "avg_return_pct": 0.92,
-  "avg_win_pct": 3.95,
+  "open_trades": 10,
+  "closed_trades": 49,
+  "win_rate": 0.633,
+  "avg_return_pct": 0.98,
+  "avg_win_pct": 3.96,
   "avg_loss_pct": -4.15,
-  "expectancy": 0.91,
+  "expectancy": 0.98,
   "best_trade": {
     "ticker": "JBHT",
     "date": "2026-06-19",
@@ -25,9 +25,9 @@
       "avg_return": -0.12
     },
     "6-7": {
-      "count": 12,
-      "win_rate": 0.667,
-      "avg_return": 3.11
+      "count": 13,
+      "win_rate": 0.692,
+      "avg_return": 3.19
     },
     "7-8": {
       "count": 4,
@@ -57,9 +57,9 @@
       "avg_return": 2.11
     },
     "50-55": {
-      "count": 21,
-      "win_rate": 0.619,
-      "avg_return": 2.44
+      "count": 22,
+      "win_rate": 0.636,
+      "avg_return": 2.52
     },
     "55-60": {
       "count": 12,
@@ -79,9 +79,9 @@
       "avg_return": 3.31
     },
     "6-8%": {
-      "count": 20,
-      "win_rate": 0.7,
-      "avg_return": 1.12
+      "count": 21,
+      "win_rate": 0.714,
+      "avg_return": 1.26
     }
   },
   "by_regime": {
@@ -91,9 +91,9 @@
       "avg_return": 3.26
     },
     "unknown": {
-      "count": 36,
-      "win_rate": 0.556,
-      "avg_return": 0.13
+      "count": 37,
+      "win_rate": 0.568,
+      "avg_return": 0.24
     }
   },
   "by_sector": {
@@ -133,16 +133,16 @@
       "avg_return": 4.56
     },
     "Unknown": {
-      "count": 36,
-      "win_rate": 0.556,
-      "avg_return": 0.13
+      "count": 37,
+      "win_rate": 0.568,
+      "avg_return": 0.24
     }
   },
   "stop_ab_test": {
     "swing": {
-      "count": 14,
-      "win_rate": 0.714,
-      "avg_return": 3.17
+      "count": 15,
+      "win_rate": 0.733,
+      "avg_return": 3.23
     },
     "atr": {
       "count": 10,
@@ -168,6 +168,15 @@
       "return_pct": 6.43,
       "status": "target_hit",
       "days_held": 1
+    },
+    {
+      "ticker": "CAH",
+      "company_name": "Cardinal Health",
+      "date": "2026-12-03",
+      "score": 6.216,
+      "return_pct": 4.11,
+      "status": "expired",
+      "days_held": 28
     },
     {
       "ticker": "BDX",
@@ -411,15 +420,6 @@
       "return_pct": -1.44,
       "status": "expired",
       "days_held": 28
-    },
-    {
-      "ticker": "SPG",
-      "company_name": "Simon Property Group",
-      "date": "2026-05-19",
-      "score": 4.668,
-      "return_pct": 1.55,
-      "status": "target_hit",
-      "days_held": 17
     }
   ]
 }

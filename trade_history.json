@@ -2467,20 +2467,20 @@
     "outcomes": {
       "1w_price": 267.83,
       "2w_price": 264.46,
-      "4w_price": null,
+      "4w_price": 279.91,
       "1w_return_pct": -0.38,
       "2w_return_pct": -1.63,
-      "4w_return_pct": null,
+      "4w_return_pct": 4.11,
       "max_gain_pct": 5.22,
       "max_drawdown_pct": -1.77,
       "target_hit": false,
       "stop_hit": false,
-      "last_price": 282.55,
-      "last_return_pct": 5.1,
-      "last_checked": "2026-12-30",
+      "last_price": 279.91,
+      "last_return_pct": 4.11,
+      "last_checked": "2026-12-31",
       "tiers_hit": []
     },
-    "status": "open"
+    "status": "expired"
   },
   {
     "id": "BDX_2026-12-12",
@@ -2525,9 +2525,9 @@
       "max_drawdown_pct": -1.18,
       "target_hit": false,
       "stop_hit": false,
-      "last_price": 213.66,
-      "last_return_pct": 1.87,
-      "last_checked": "2026-12-30",
+      "last_price": 210.84,
+      "last_return_pct": 0.53,
+      "last_checked": "2026-12-31",
       "tiers_hit": []
     },
     "status": "open"
@@ -2566,18 +2566,18 @@
     "reasoning": "WTW is 5.5% below its 20-day high with RSI at 49.7, offering a controlled pullback into an uptrend (price above 50 MA at 331.0). Volume spiked 2.0\u00d7 above average on a bullish candle, confirming institutional interest.",
     "outcomes": {
       "1w_price": 355.69,
-      "2w_price": null,
+      "2w_price": 350.43,
       "4w_price": null,
       "1w_return_pct": 4.0,
-      "2w_return_pct": null,
+      "2w_return_pct": 2.46,
       "4w_return_pct": null,
       "max_gain_pct": 4.51,
       "max_drawdown_pct": -0.14,
       "target_hit": false,
       "stop_hit": false,
-      "last_price": 353.56,
-      "last_return_pct": 3.38,
-      "last_checked": "2026-12-30",
+      "last_price": 350.43,
+      "last_return_pct": 2.46,
+      "last_checked": "2026-12-31",
       "tiers_hit": []
     },
     "status": "open"
@@ -2616,18 +2616,18 @@
     "reasoning": "AMGN is 4.4% below its 20-day high with RSI at 50.9, offering a controlled pullback into an uptrend (price above 50 MA at 453.42). Volume spiked 1.51\u00d7 above average on a bullish candle, confirming institutional interest.",
     "outcomes": {
       "1w_price": 476.44,
-      "2w_price": null,
+      "2w_price": 469.94,
       "4w_price": null,
       "1w_return_pct": 2.04,
-      "2w_return_pct": null,
+      "2w_return_pct": 0.65,
       "4w_return_pct": null,
       "max_gain_pct": 2.22,
       "max_drawdown_pct": 0,
       "target_hit": false,
       "stop_hit": false,
-      "last_price": 473.22,
-      "last_return_pct": 1.35,
-      "last_checked": "2026-12-30",
+      "last_price": 469.94,
+      "last_return_pct": 0.65,
+      "last_checked": "2026-12-31",
       "tiers_hit": []
     },
     "status": "open"
@@ -2677,7 +2677,7 @@
       "stop_hit": false,
       "last_price": 19.02,
       "last_return_pct": -2.96,
-      "last_checked": "2026-12-30",
+      "last_checked": "2026-12-31",
       "tiers_hit": []
     },
     "status": "open"
@@ -2721,13 +2721,13 @@
       "1w_return_pct": 1.07,
       "2w_return_pct": null,
       "4w_return_pct": null,
-      "max_gain_pct": 1.52,
+      "max_gain_pct": 1.6,
       "max_drawdown_pct": -0.86,
       "target_hit": false,
       "stop_hit": false,
-      "last_price": 414.0,
-      "last_return_pct": 1.52,
-      "last_checked": "2026-12-30",
+      "last_price": 414.31,
+      "last_return_pct": 1.6,
+      "last_checked": "2026-12-31",
       "tiers_hit": []
     },
     "status": "open"
@@ -2877,7 +2877,7 @@
       "stop_hit": false,
       "last_price": 19.02,
       "last_return_pct": -3.65,
-      "last_checked": "2026-12-30",
+      "last_checked": "2026-12-31",
       "tiers_hit": []
     },
     "status": "open"
@@ -2925,9 +2925,9 @@
       "max_drawdown_pct": 0,
       "target_hit": false,
       "stop_hit": false,
-      "last_price": 282.55,
-      "last_return_pct": 5.35,
-      "last_checked": "2026-12-30",
+      "last_price": 279.91,
+      "last_return_pct": 4.37,
+      "last_checked": "2026-12-31",
       "tiers_hit": []
     },
     "status": "open"
@@ -2975,9 +2975,9 @@
       "max_drawdown_pct": -0.77,
       "target_hit": false,
       "stop_hit": false,
-      "last_price": 77.4,
-      "last_return_pct": 1.32,
-      "last_checked": "2026-12-30",
+      "last_price": 76.55,
+      "last_return_pct": 0.21,
+      "last_checked": "2026-12-31",
       "tiers_hit": []
     },
     "status": "open"
@@ -3025,9 +3025,9 @@
       "max_drawdown_pct": 0,
       "target_hit": false,
       "stop_hit": false,
-      "last_price": 213.57,
-      "last_return_pct": 2.93,
-      "last_checked": "2026-12-30",
+      "last_price": 211.89,
+      "last_return_pct": 2.12,
+      "last_checked": "2026-12-31",
       "tiers_hit": []
     },
     "status": "open"
@@ -3075,9 +3075,9 @@
       "max_drawdown_pct": -0.03,
       "target_hit": false,
       "stop_hit": false,
-      "last_price": 285.25,
-      "last_return_pct": 1.7,
-      "last_checked": "2026-12-30",
+      "last_price": 283.36,
+      "last_return_pct": 1.02,
+      "last_checked": "2026-12-31",
       "tiers_hit": []
     },
     "status": "open"
