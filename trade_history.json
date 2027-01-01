@@ -2525,9 +2525,9 @@
       "max_drawdown_pct": -1.18,
       "target_hit": false,
       "stop_hit": false,
-      "last_price": 210.84,
-      "last_return_pct": 0.53,
-      "last_checked": "2026-12-31",
+      "last_price": 211.2,
+      "last_return_pct": 0.7,
+      "last_checked": "2027-01-01",
       "tiers_hit": []
     },
     "status": "open"
@@ -2575,9 +2575,9 @@
       "max_drawdown_pct": -0.14,
       "target_hit": false,
       "stop_hit": false,
-      "last_price": 350.43,
-      "last_return_pct": 2.46,
-      "last_checked": "2026-12-31",
+      "last_price": 351.32,
+      "last_return_pct": 2.73,
+      "last_checked": "2027-01-01",
       "tiers_hit": []
     },
     "status": "open"
@@ -2625,9 +2625,9 @@
       "max_drawdown_pct": 0,
       "target_hit": false,
       "stop_hit": false,
-      "last_price": 469.94,
-      "last_return_pct": 0.65,
-      "last_checked": "2026-12-31",
+      "last_price": 470.33,
+      "last_return_pct": 0.73,
+      "last_checked": "2027-01-01",
       "tiers_hit": []
     },
     "status": "open"
@@ -2675,9 +2675,9 @@
       "max_drawdown_pct": -2.96,
       "target_hit": false,
       "stop_hit": false,
-      "last_price": 19.02,
-      "last_return_pct": -2.96,
-      "last_checked": "2026-12-31",
+      "last_price": 19.05,
+      "last_return_pct": -2.81,
+      "last_checked": "2027-01-01",
       "tiers_hit": []
     },
     "status": "open"
@@ -2721,13 +2721,13 @@
       "1w_return_pct": 1.07,
       "2w_return_pct": null,
       "4w_return_pct": null,
-      "max_gain_pct": 1.6,
+      "max_gain_pct": 1.94,
       "max_drawdown_pct": -0.86,
       "target_hit": false,
       "stop_hit": false,
-      "last_price": 414.31,
-      "last_return_pct": 1.6,
-      "last_checked": "2026-12-31",
+      "last_price": 415.72,
+      "last_return_pct": 1.94,
+      "last_checked": "2027-01-01",
       "tiers_hit": []
     },
     "status": "open"
@@ -2875,9 +2875,9 @@
       "max_drawdown_pct": -3.65,
       "target_hit": false,
       "stop_hit": false,
-      "last_price": 19.02,
-      "last_return_pct": -3.65,
-      "last_checked": "2026-12-31",
+      "last_price": 19.05,
+      "last_return_pct": -3.5,
+      "last_checked": "2027-01-01",
       "tiers_hit": []
     },
     "status": "open"
@@ -2925,9 +2925,9 @@
       "max_drawdown_pct": 0,
       "target_hit": false,
       "stop_hit": false,
-      "last_price": 279.91,
-      "last_return_pct": 4.37,
-      "last_checked": "2026-12-31",
+      "last_price": 280.96,
+      "last_return_pct": 4.76,
+      "last_checked": "2027-01-01",
       "tiers_hit": []
     },
     "status": "open"
@@ -2975,9 +2975,9 @@
       "max_drawdown_pct": -0.77,
       "target_hit": false,
       "stop_hit": false,
-      "last_price": 76.55,
-      "last_return_pct": 0.21,
-      "last_checked": "2026-12-31",
+      "last_price": 76.61,
+      "last_return_pct": 0.29,
+      "last_checked": "2027-01-01",
       "tiers_hit": []
     },
     "status": "open"
@@ -3025,9 +3025,9 @@
       "max_drawdown_pct": 0,
       "target_hit": false,
       "stop_hit": false,
-      "last_price": 211.89,
-      "last_return_pct": 2.12,
-      "last_checked": "2026-12-31",
+      "last_price": 211.67,
+      "last_return_pct": 2.01,
+      "last_checked": "2027-01-01",
       "tiers_hit": []
     },
     "status": "open"
@@ -3075,9 +3075,9 @@
       "max_drawdown_pct": -0.03,
       "target_hit": false,
       "stop_hit": false,
-      "last_price": 283.36,
-      "last_return_pct": 1.02,
-      "last_checked": "2026-12-31",
+      "last_price": 282.79,
+      "last_return_pct": 0.82,
+      "last_checked": "2027-01-01",
       "tiers_hit": []
     },
     "status": "open"
